@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="ONYX AI — a sharper assistant for ideas, research, and building.">
+  <title>ONYX AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/" aria-label="ONYX AI home">
+        <span class="brand-mark">O</span>
+        <span class="brand-name">ONYX<span>AI</span></span>
+      </a>
+      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="side-link active"><span class="side-icon">✳</span> Assistant</button>
+      <div class="side-label recent-label">RECENT</div>
+      <div id="historyList" class="history-list"><div class="history-empty">Your conversations will appear here.</div></div>
+      <div class="sidebar-bottom">
+        <div class="status-line"><span class="status-dot" id="statusDot"></span><span id="statusText">Checking connection…</span></div>
+        <div class="profile"><div class="avatar">O</div><div><strong>ONYX</strong><small>Personal assistant</small></div><span class="profile-menu">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="topbar-title">Assistant <span class="model-pill"><i></i> ONYX intelligence</span></div>
+        <button class="top-action" id="clearChat" title="Clear current chat">↻ <span>Reset</span></button>
+      </header>
+
+      <section class="chat-scroll" id="chatScroll">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb"><div class="orb-core">O</div><span class="orb-ring ring-one"></span><span class="orb-ring ring-two"></span></div>
+          <div class="eyebrow"><span></span> YOUR AI, REFINED</div>
+          <h1>Think bigger.<br><em>Build anything.</em></h1>
+          <p>I'm ONYX. Ask me to explore an idea, solve a problem, write code, or help you figure out what's next.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me plan and build a new app from scratch."><span>⌘</span><strong>Build a project</strong><small>Turn an idea into a plan</small></button>
+            <button class="suggestion" data-prompt="Explain a difficult topic clearly, with an example."><span>✧</span><strong>Learn something</strong><small>Make complex things simple</small></button>
+            <button class="suggestion" data-prompt="Research the latest developments in AI and summarize what matters."><span>⌕</span><strong>Research a topic</strong><small>Find useful information</small></button>
+            <button class="suggestion" data-prompt="Review this code and help me improve it:"><span>⌁</span><strong>Improve my code</strong><small>Debug, refactor, and explain</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="Message ONYX…" maxlength="12000" aria-label="Message ONYX"></textarea>
+          <div class="composer-bottom">
+            <div class="composer-hint"><span class="spark">✦</span> Responses can make mistakes. Check important details.</div>
+            <button class="send-button" id="sendButton" type="submit" aria-label="Send message"><span>↑</span></button>
+          </div>
+        </form>
+        <div class="footer-note">ONYX AI <span>•</span> Built to help you think and create</div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
