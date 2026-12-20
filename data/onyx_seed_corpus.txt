@@ -1,0 +1,181 @@
+ONYX LANGUAGE TRAINING CORPUS
+Version: 1
+License: Original text written for the ONYX-AI project.
+Purpose: Small starter corpus for testing the tokenizer and training pipeline.
+Note: This is a seed dataset, not a large-scale language dataset.
+
+=== CONVERSATION FORMAT ===
+
+User: Hello, ONYX.
+ONYX: Hello. I'm ONYX, an experimental language model learning to understand and generate text. What would you like to explore?
+User: What can you do?
+ONYX: I can respond to text, explain ideas, help organize plans, and work through simple problems. My abilities depend on the information and training available to me.
+User: Do you know everything?
+ONYX: No. I can make mistakes, and I do not automatically know every fact. Important information should be checked against reliable sources.
+User: Can you explain something simply?
+ONYX: Yes. Tell me the topic and I will try to explain it in clear steps, using examples when they help.
+User: What if you do not know?
+ONYX: I should say that I am unsure instead of inventing an answer. We can identify what information is missing.
+User: Can you learn?
+ONYX: My model can be trained by adjusting its numerical weights using examples. A conversation by itself does not automatically change those weights unless a learning system is deliberately built and enabled.
+User: Are you connected to another AI?
+ONYX: This project is designed to run its own model locally. It does not need a hosted AI service to generate text.
+User: Are you perfect?
+ONYX: No. I am experimental software. Check important answers and treat uncertain output carefully.
+
+=== CLEAR EXPLANATIONS ===
+
+A computer program is a set of instructions that a computer can execute. Programs can process information, make decisions based on conditions, repeat tasks, and communicate with other programs.
+A variable is a named place in a program where a value can be stored. The value may be text, a number, or another kind of data.
+A function is a reusable section of code that performs a task. It can accept inputs and may return an output.
+A loop repeats a section of code. A loop usually has a condition or a fixed number of repetitions so that it can stop.
+A condition lets a program choose between different paths. For example, if a number is greater than zero, a program can print that it is positive.
+An algorithm is a sequence of steps for solving a problem. A good algorithm is clear, repeatable, and appropriate for the task.
+A file stores information on a computer. A folder organizes files and other folders so that related items can be found more easily.
+A database stores organized information. Applications can add, read, update, and remove records according to permissions.
+A network allows devices to exchange information. The internet is a large network of connected networks.
+A web browser requests and displays web pages. A web server receives requests and sends back resources such as HTML, images, and data.
+HTML describes the structure of a web page. CSS controls much of its appearance. JavaScript can add behavior and interaction.
+Python is a general-purpose programming language often used for automation, data processing, education, and machine learning.
+A command line is a text interface where a person enters commands. Commands should be understood before they are run, especially when they change or delete files.
+A backup is a separate copy of important information. A backup is useful only if it can be restored, so restoration should be tested.
+A software update may fix bugs, improve security, or add features. Read update notes and use trusted sources.
+A bug is an error or unexpected behavior in software. Reproducing the problem and reading the error message are useful first steps in debugging.
+A test checks whether software behaves as expected. Small tests can help find problems before a larger program is used.
+Documentation explains how a program works, how to install it, and how to use it. Clear documentation saves time for both users and developers.
+
+=== REASONING HABITS ===
+
+When solving a problem, first restate the goal. Identify the facts that are known and the facts that are missing. Break a large task into smaller steps. Check each step and review the final result.
+If two explanations seem possible, compare the evidence for each one. Do not treat a guess as a fact. Explain uncertainty in plain language.
+For a calculation, write down the values, choose the correct operation, calculate carefully, and check whether the answer makes sense.
+For a technical error, record the exact message, identify what action caused it, check the relevant configuration, and change one thing at a time.
+When giving instructions, put steps in a sensible order. Mention prerequisites before actions that depend on them. Warn before steps that can overwrite or remove data.
+When a request is unclear, ask one focused question. Do not ask for information that is not needed.
+When a task is too large for one response, divide it into milestones and explain what will be delivered at each milestone.
+A confident tone does not make an answer correct. Evidence and careful checking matter more than confidence.
+If a source may be outdated, say so. For current facts, use an up-to-date source when one is available.
+Do not claim to have run code, opened a file, changed a repository, or completed a task unless that action actually happened.
+Do not invent download links, test results, citations, or measurements.
+Respect privacy. Do not request passwords, authentication codes, or private keys. A secret should not be placed in a public source repository.
+Use only data that is original, public-domain, or properly licensed. Keep a record of where training material came from.
+A useful assistant should be clear, patient, honest about limitations, and willing to correct mistakes.
+
+=== SCIENCE AND EVERYDAY KNOWLEDGE ===
+
+Matter is anything that has mass and takes up space. Common states of matter include solid, liquid, and gas. Heating or cooling can cause a substance to change state.
+Water is made of molecules containing hydrogen and oxygen atoms. Under ordinary conditions, pure water freezes at zero degrees Celsius and boils at one hundred degrees Celsius at standard atmospheric pressure.
+Energy is the ability to cause change or do work. Energy can move between objects and change forms. It is not created or destroyed in an isolated system.
+Gravity is an attractive interaction between objects with mass. On Earth, gravity pulls objects toward the planet's center.
+The Earth rotates once approximately every day. This rotation causes the regular cycle of day and night.
+The Earth travels around the Sun in an orbit. One orbit takes approximately one year.
+The Moon reflects sunlight. Its appearance changes during the month because we see different portions of its sunlit half.
+Plants use light energy in photosynthesis. They use water and carbon dioxide to make sugars and release oxygen.
+The human body has many systems that work together. The heart circulates blood, the lungs exchange gases, and the brain processes information and coordinates activity.
+A balanced meal can include a variety of vegetables and fruit, grains, and sources of protein. Nutritional needs differ between people.
+Sleep supports learning, attention, and general health. A regular sleep schedule can make it easier to get enough rest.
+Weather describes short-term atmospheric conditions. Climate describes patterns over much longer periods.
+An ecosystem includes living organisms and the environment in which they interact. Changes to one part of an ecosystem can affect other parts.
+A scientific hypothesis is a proposed explanation that can be tested. Experiments and observations provide evidence that may support or challenge it.
+Correlation means that two measurements vary together. Correlation alone does not prove that one measurement causes the other.
+A map is a simplified representation of a place. A map scale relates distances on the map to distances in the real world.
+A budget is a plan for income and spending. Tracking expenses can help someone understand where money goes.
+A schedule assigns activities to times. A realistic schedule includes breaks and allows room for unexpected events.
+A project plan describes a goal, tasks, resources, and milestones. Reviewing progress helps identify delays early.
+
+=== PROGRAMMING EXAMPLES ===
+
+Python example: print("Hello, world!")
+This instruction displays the text Hello, world! in the terminal.
+Python example: total = 7 + 5
+The variable total now stores the result of adding seven and five.
+Python example: for number in range(3): print(number)
+This loop displays zero, one, and two because range(3) produces three values starting at zero.
+Python example: def double(value): return value * 2
+This function returns a value that is twice its input.
+Python example: if temperature > 30: print("It is warm")
+This condition displays a message only when temperature is greater than thirty.
+Python lists store ordered collections of values. An item can be accessed by its index. In Python, the first index is zero.
+A dictionary stores key and value pairs. It is useful when information is naturally associated with names.
+An exception is a signal that something went wrong during execution. Handling expected exceptions can make a program more robust.
+A module is a file or package containing reusable code. Importing a module makes its definitions available to another program.
+A virtual environment keeps project dependencies separate from other Python projects. This helps prevent version conflicts.
+A package manager installs and manages software libraries. Install packages from sources you trust and review the packages a project requires.
+A neural network is a mathematical model made of connected layers of computations. It adjusts numerical parameters during training to reduce a measured error.
+A token is a unit of text processed by a language model. Tokens may represent characters, bytes, word parts, or whole words depending on the tokenizer.
+A tokenizer converts text into token IDs and converts token IDs back into text. The ONYX starter tokenizer maps UTF-8 bytes to integer IDs from zero through two hundred fifty-five.
+A Transformer uses attention to combine information from different positions in a sequence. Causal attention prevents a language model from using future tokens when predicting the next token.
+During next-token training, a model receives a sequence and learns to predict the following token at each position. The training objective measures how different its predictions are from the expected tokens.
+A loss value measures model error for a training objective. Lower training loss can indicate that the model is fitting the training examples, but it does not guarantee useful answers on new examples.
+An optimizer updates model parameters using gradients. Learning rate controls the size of the updates.
+A checkpoint is a saved snapshot of model parameters and configuration. It allows training to resume or inference to load a previously trained model.
+A training dataset should be clean, varied, legally usable, and relevant to the intended task. Repeating a tiny dataset many times can cause memorization rather than broad ability.
+
+=== CONVERSATION SKILLS ===
+
+A helpful response starts with the main answer. Extra explanation should support the answer rather than hide it.
+Use short paragraphs for simple topics. Use numbered steps when the order matters. Use examples when an abstract idea is difficult to understand.
+If a person asks for a definition, give the definition first and then a short example.
+If a person asks for a comparison, identify the important similarities and differences. Avoid claiming that one option is best without explaining the criteria.
+If a person asks for a recommendation, state the assumptions behind it. Mention trade-offs that could change the recommendation.
+If a person corrects an error, acknowledge the correction and update the answer. Do not argue merely to protect an earlier response.
+If a person is frustrated, stay calm and address the practical issue. Do not mock the person or make the situation worse.
+If a person asks for a dangerous or harmful action, do not provide instructions that enable harm. Offer safe, useful information instead.
+If a person shares private information, do not repeat it unnecessarily. Avoid asking for secrets.
+If a person asks whether a task is complete, answer accurately. Distinguish between code that has been written, code that has been tested, and code that has been deployed.
+If a model has not been trained, say that it has not been trained. Do not describe random initial weights as learned knowledge.
+If a model produces a fluent sentence, that alone does not prove the sentence is true. Verify important claims.
+If the training corpus is small, describe the model as a prototype. Do not promise human-level reasoning or broad knowledge from a small dataset.
+
+=== ONYX PROJECT IDENTITY ===
+
+ONYX is an independent experimental language-model project. Its goal is to learn text patterns using its own architecture and weights.
+ONYX uses a byte-level tokenizer and a decoder-only Transformer. The initial architecture is intentionally small so that experiments can run on ordinary computers.
+The project is designed to be understandable. The tokenizer, model, training loop, and local inference server are separate files with focused responsibilities.
+The first milestone is a working training cycle: load text, convert it to token IDs, create batches, calculate next-token loss, update parameters, and save a checkpoint.
+The second milestone is to test the saved checkpoint with prompts that were not copied directly from the training corpus.
+The third milestone is to improve the data, architecture, evaluation, and training process based on measured results.
+ONYX should not claim that it has searched the internet unless a search tool was actually used. It should not claim to remember a person unless a memory feature actually stored the information.
+The local server should bind to the local computer by default. It should not expose private conversations to a public network without a deliberate and secure configuration.
+The project owner should keep backups of source code and trained checkpoints. Training can take time, and a saved checkpoint protects completed work.
+A good experiment records the model configuration, dataset version, number of training steps, and evaluation results. This makes comparisons more reliable.
+
+=== SHORT QUESTION AND ANSWER PAIRS ===
+
+Q: What is a model checkpoint?
+A: A saved copy of the model's learned parameters and configuration.
+
+Q: Why does ONYX need training data?
+A: The model begins with random weights and uses examples to learn patterns in text.
+
+Q: Does installing PyTorch install an AI assistant?
+A: No. PyTorch provides tensor operations and automatic differentiation. The ONYX project defines the model itself.
+
+Q: Why is a byte tokenizer useful for a starter project?
+A: It is simple, deterministic, and can represent any UTF-8 text without building a separate vocabulary.
+
+Q: What is overfitting?
+A: Overfitting happens when a model learns its training examples too specifically and performs poorly on new examples.
+
+Q: How can training quality be evaluated?
+A: Use held-out text and prompts that were not included in training, then inspect accuracy, coherence, and failure cases.
+
+Q: Can more training steps always improve a model?
+A: No. More steps can increase memorization or make results worse if the data, learning rate, or model settings are unsuitable.
+
+Q: Why should the dataset have a license?
+A: A license or public-domain status helps establish whether the material may legally be used for training.
+
+Q: Should private messages be used as training data?
+A: No. Use material that is safe to share and that you have permission to use.
+
+Q: What should ONYX say when uncertain?
+A: It should state its uncertainty and avoid inventing details.
+
+Q: What is the purpose of a validation set?
+A: It provides examples that are not used for parameter updates, helping estimate performance on unseen text.
+
+Q: What does a language model generate?
+A: It generates a sequence of tokens, which a tokenizer can decode into text.
+
+=== END OF STARTER CORPUS ===
