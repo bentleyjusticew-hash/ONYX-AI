@@ -1,56 +1,36 @@
-# ONYX AI
+# ONYX AI — built from the model up
 
-ONYX AI is a full-stack personal AI chat app. It uses the OpenAI Responses API from a server-side Node.js backend, includes web search, and keeps a local conversation list in the browser.
+ONYX is an experimental language model project. It does not call OpenAI, Gemini, Ollama, or any hosted AI API, and it does not download pretrained model weights.
 
-## Features
+## What is implemented
+- A custom byte-level UTF-8 tokenizer (256 token IDs).
+- A decoder-only Transformer written in model.py, with causal self-attention, feed-forward blocks, embeddings, residual paths, and an output head.
+- A next-token training loop, gradient clipping, and checkpoint saving.
+- A local inference engine and chat server.
+- Randomly initialized weights trained only from text you provide.
 
-- Dark, crimson-accented responsive chat interface
-- OpenAI Responses API integration
-- Web search tool available to the model
-- Follow-up context using response IDs
-- Local conversation history in browser storage
-- API key stays on the server; it is never sent to frontend JavaScript
-- Configurable model through `ONYX_MODEL`
+PyTorch is used as the tensor and automatic-differentiation engine. It is not supplying an AI model or pretrained weights.
 
-## Requirements
+## Run on Windows
+1. Install Python 3.10 or newer.
+2. In the repository folder, run:
+   - py -m venv .venv
+   - .venv\Scripts\activate
+   - python -m pip install --upgrade pip
+   - pip install -r requirements.txt
+3. Add original, public-domain, or licensed plain-text files inside data/.
+4. Train a first small model:
+   - python train.py --steps 3000 --batch-size 4 --context 128 --width 128 --layers 4 --heads 4
+5. Start the local chat:
+   - python server.py
+6. Open http://127.0.0.1:3000.
 
-- Node.js 20 or newer
-- An OpenAI API key with access to the model configured in `ONYX_MODEL`
+Weights are saved to checkpoints/onyx.pt. The server binds only to localhost.
 
-## Run locally
+## Hardware and expectations
+CPU training works but may be slow. CUDA is used if PyTorch can access a compatible NVIDIA GPU. Older cards may not be supported by current PyTorch builds, so the GTX 960M may fall back to CPU. Start with the small configuration.
 
-1. Clone this repository.
-2. Install dependencies:
+This is a real neural language model, but it is not ChatGPT-level. A randomly initialized model trained on a small amount of text will produce weak and repetitive output. Useful conversational ability requires a large clean dataset, many training steps, and substantially more compute. The repository contains the architecture and training system, not hidden pretrained weights.
 
-   ```bash
-   npm install
-   ```
-
-3. Copy `.env.example` to `.env`.
-4. Put your API key in `.env`:
-
-   ```env
-   OPENAI_API_KEY=your_key_here
-   ONYX_MODEL=gpt-6.3-astra
-   PORT=3000
-   ```
-
-5. Start ONYX:
-
-   ```bash
-   npm start
-   ```
-
-6. Open http://localhost:3000.
-
-If your API project does not have access to the default model, set `ONYX_MODEL` to a model available to your account. API usage may incur charges.
-
-## Deploy
-
-Deploy this as a Node.js web service on a host that supports persistent environment variables. Set `OPENAI_API_KEY` and optionally `ONYX_MODEL` in the host's secret/environment settings. Do not commit your real `.env` file or expose your API key in browser code.
-
-GitHub Pages alone cannot run this backend. It can host static files, but the API requests need a separately hosted server.
-
-## Current boundaries
-
-The first version can chat and search the web. It does not have permission to control your computer, access private files, send messages, or change accounts. Those features need explicit integrations, authentication, and approval checks before they should be enabled.
+## Privacy
+Chat messages and training text stay on the local machine. The app does not send them to a remote AI provider. Browser conversation history is stored in local browser storage.
