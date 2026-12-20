@@ -1,20 +1,14 @@
-name: ONYX AI CI
-
+name: Python checks
 on:
   push:
-    branches: [main]
   pull_request:
-    branches: [main]
-
 jobs:
-  validate:
+  syntax:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
-          cache: npm
-      - run: npm install
-      - run: node --check server.js
-      - run: node --check public/app.js
+          python-version: "3.11"
+      - name: Compile project
+        run: python -m py_compile model.py tokenizer.py train.py server.py
