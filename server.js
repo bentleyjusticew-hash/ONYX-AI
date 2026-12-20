@@ -12,6 +12,26 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 app.use(express.json({ limit: "1mb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
+// Small per-IP guardrail for the starter deployment. Use a proper shared
+// rate limiter and authentication before opening a larger public service.
+const requestWindows = new Map();
+app.use("/api/chat", (req, res, next) => {
+  const now = Date.now();
+  const key = req.ip || "unknown";
+  const windowMs = 10 * 60 * 1000;
+  const limit = 20;
+  const current = requestWindows.get(key);
+  if (!current || now - current.startedAt >= windowMs) {
+    requestWindows.set(key, { startedAt: now, count: 1 });
+    return next();
+  }
+  if (current.count >= limit) {
+    return res.status(429).json({ error: "You've sent a lot of messages recently. Please wait a few minutes and try again." });
+  }
+  current.count += 1;
+  next();
+});
+
 const instructions = `
 You are ONYX, a capable, thoughtful AI assistant.
 
